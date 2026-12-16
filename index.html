@@ -1,169 +1,281 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
-<title>ONE - Personal Resume</title>
-<link href="styles.css" rel="stylesheet" type="text/css">
-<link rel="stylesheet" href="css/prettyPhoto.css" type="text/css" media="screen" charset="utf-8" />
-<link href='http://fonts.googleapis.com/css?family=Bree+Serif' rel='stylesheet' type='text/css'>
-<link href='http://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boburshox Xamraqulov — 3D &amp; Web Designer, Tashkent</title>
+<meta name="description" content="Boburshox Xamraqulov — 3D and web designer from Tashkent, Uzbekistan, studying finance and data science. Characters, product renders, interiors and websites.">
+<meta name="author" content="Boburshox Xamraqulov">
+<meta name="theme-color" content="#f2eee6">
+<link rel="canonical" href="https://lstakva.github.io/">
 
-<script type='text/javascript' src="http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js?ver=3.3"></script>	
-<script type="text/javascript" src="js/jquery.prettyPhoto.js"></script>
-<script type="text/javascript" src="js/jquery.easing.1.3.js"></script>
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Boburshox Xamraqulov — 3D &amp; Web Designer">
+<meta property="og:description" content="3D models, product renders, interiors and websites. Based in Tashkent, Uzbekistan.">
+<meta property="og:url" content="https://lstakva.github.io/">
+<meta property="og:image" content="https://lstakva.github.io/images/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
 
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&amp;family=Manrope:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="styles.css" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<script src="js/main.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Boburshox Xamraqulov",
+  "jobTitle": "3D & Web Designer",
+  "email": "mailto:hamroqulovb47@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Tashkent", "addressCountry": "UZ" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Central Asian University" },
+  "knowsLanguage": ["uz", "en", "ja"],
+  "url": "https://lstakva.github.io/",
+  "sameAs": [
+    "https://www.linkedin.com/in/exfert/",
+    "https://t.me/exfer1",
+    "https://www.instagram.com/exfer1",
+    "https://www.facebook.com/boburshoh.hamroqulov",
+    "https://twitter.com/Boburshokhroma",
+    "https://www.youtube.com/channel/UC95GK4CCeBV1_kHLpPlM4XQ"
+  ]
+}
+</script>
 </head>
 
 <body>
-<div id="header">
-	<div id="logo"><a href="#"><img src="images/logo.png"></a></div>
-	<ul id="main-menu">
-    	<li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#connect">Connect</a></li>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M21.5 4.2 2.9 11.4c-1 .4-1 1.5 0 1.8l4.6 1.4 1.8 5.5c.2.7 1.1.9 1.6.4l2.6-2.4 4.8 3.5c.7.5 1.6.1 1.8-.7l3.1-14.6c.2-.9-.6-1.5-1.5-1.1Zm-4 4.3-7.7 7-.3 3.3-1.4-4.6 9-5.9c.4-.3.8.1.4.2Z" fill="currentColor"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4 9h3.6v11H4zM5.8 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM9.8 9h3.4v1.6c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.3 2.4 4.3 5.5V20h-3.6v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H9.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h3V4.2h-3c-2.6 0-4.3 1.8-4.3 4.4V11H7v3.8h2.7V21h3.9v-6.2h3l.5-3.8h-3.5V9.1c0-.7.3-1.1 1.4-1.1Z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M17.8 3h3.3l-7.2 8.2L22.3 21h-6.6l-5.2-6.8L4.6 21H1.3l7.7-8.8L.9 3h6.8l4.7 6.2Zm-1.2 16.1h1.8L6.6 4.8H4.6Z" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.7 4.7 12 4.7 12 4.7s-6.7 0-8.5.5a2.8 2.8 0 0 0-2 2C1 9 1 12 1 12s0 3 .5 4.8a2.8 2.8 0 0 0 2 2c1.8.5 8.5.5 8.5.5s6.7 0 8.5-.5a2.8 2.8 0 0 0 2-2C23 15 23 12 23 12s0-3-.5-4.8ZM9.8 15.3V8.7l5.7 3.3Z" fill="currentColor"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<header class="site-header">
+  <a class="monogram" href="#top" aria-label="Boburshox Xamraqulov — home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10"/><text x="20" y="26.5" text-anchor="middle">BX</text></svg>
+  </a>
+  <nav aria-label="Main">
+    <ul class="nav">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
     </ul>
-</div>
+  </nav>
+</header>
 
-<div id="container">
+<main id="main">
 
-<!--Begin About Section-->
-    <div id="about">
-    	<h1>About</h1>
-        <ul id="top-social">
-        	<li><a href="https://www.facebook.com/boburshoh.hamroqulov" class="facebook">Facebook</a></li>
-            <li><a href="https://twitter.com/Boburshokhroma" class="twitter">Twitter</a></li>
-            <li><a href="#" class="linkedin">LinkedIn</a></li>
-        </ul>
-        <div class="top-divider"></div>
-        <div class="content">
-        	<img src="images/designer-photo.jpg" />
-            <h2>My Name is Boburshokh and I am 3D/Web Designer.</h2>
-            <p>I live in Milky way. Love my mother, country, friends. This is my First autobiography. So i present you it!</p> 
-            <ul id="service-icons">
-            	<li class="services-design">Design</li>
-                <li class="services-mobile">Mobile</li>
-                <li class="services-film">Film</li>
-                <li class="services-photo">Photo</li>
-            </ul>
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Tashkent, Uzbekistan · <span id="local-time">—</span> local time</p>
+      <h1 class="hero-name">
+        <span class="line">Boburshox</span>
+        <span class="line">Xamraqulov<span class="accent">.</span></span>
+      </h1>
+      <p class="hero-lede">3D &amp; web designer shaping characters, products and spaces — and a finance &amp; data science student who speaks Python.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#work">See my work <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#contact">Say salom</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="scene" id="scene" title="Drag to spin">
+        <div class="cube" id="cube">
+          <div class="face f-front"  style="background-image:url(images/work/thumbs/pablo.webp)"></div>
+          <div class="face f-back"   style="background-image:url(images/work/thumbs/work-thumb3.webp)"></div>
+          <div class="face f-right"  style="background-image:url(images/work/thumbs/work-thumb10.webp)"></div>
+          <div class="face f-left"   style="background-image:url(images/work/thumbs/work-thumb6.webp)"></div>
+          <div class="face f-top"    style="background-image:url(images/work/thumbs/work-thumb1.webp)"></div>
+          <div class="face f-bottom" style="background-image:url(images/work/thumbs/work-thumb7.webp)"></div>
         </div>
-    <div class="bottom-divider"></div> 
+        <div class="cube-shadow"></div>
+      </div>
+      <p class="scene-hint">drag to spin ↻</p>
     </div>
-<!--End About Section-->
+  </section>
 
-<!--Begin Experience Section-->   
-    <div id="experience">
-    	<h1>Experience</h1>
-        <div class="top-divider"></div>
-        <div class="content">
-            <div class="col">
-            <h2>Description of Work</h2>
-            <p>Well, firstly:
-                What is my work is? Web designers plan, create and code internet sites and web pages, many of which combine text with sounds, pictures, graphics and video clips.The primary job of a 3D designer is to design and create three-dimensional models based on a client's specifications and requirements. Your duties will include developing a 3D design for new products, reviewing and enhancing the 3D design of existing products, and understanding project requirements.</p>
-            </div>
-            
-            <div class="col col-mid">
-            <h2>Responsibilities</h2>
-            A web designer is responsible for creating the design and layout of a website or web pages. It and can mean working on a brand new website or updating an already existing site. Their role is different to web developers, who specialise in making web designs a reality or writing code that dictates how different parts of the website fit together. However, there can be crossover between the two roles.Manage and release data into Chrysler Teamcenter.
-            Fulfill the task of improving the firm's renderings by teaching Vray and Kubota Photoshop imaging procedures to all the renderers.
-            Aid with various drafting services in AutoCAD and Revit.
-            Light the environment art in 3d studio max and Photoshop.
-            Work as AutoCAD and Revit designer on residential and commercial buildings.
-            Update plans regularly to reflect field work and provide client with final as-built drawings.
-            </div>
-            
-            <div class="col">
-            <h2>Skills</h2>
-            <div>
-            Creativity</div>
-            <div>Patience</div>
-            <div>Attention to detail</div>
-            <div>Analytical skills</div>
-            <div>Communication skills</div>
-            <div>Technical ability</div>
-            <div>Excellent IT skills</div>
-            <div>SEO knowledge</div>
-            Experience of using programmes such as PhotoShop and InDesign
-            </div>
-        </div>    
-        <div class="bottom-divider"></div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>3D modeling</span><i>✳</i><span>Rendering</span><i>✳</i><span>Web design</span><i>✳</i><span>Python</span><i>✳</i><span>Data science</span><i>✳</i><span>Finance</span><i>✳</i>
+      <span>3D modeling</span><i>✳</i><span>Rendering</span><i>✳</i><span>Web design</span><i>✳</i><span>Python</span><i>✳</i><span>Data science</span><i>✳</i><span>Finance</span><i>✳</i>
     </div>
-<!--End Experience Section-->
+  </div>
 
-<!--Begin Work Section-->  
-    <div id="work">
-    	<h1>Work</h1>
-        <div class="top-divider"></div>
-        	<div class="content">
-            	<ul id="work-thumbs">
-                	<li><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/work-thumb1.jpg" width="192" height="108></a></li>
-                    <li><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/pablo.jpg" width="192" height="108></a></li>
-                    <li><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/work-thumb3.jpg" width="160" height="120></a></li>
-                    <li class="last"><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/work-thumb4.jpg" width="192" height="181></a></li>
-                    <li><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/work-thumb5.jpg" width="192" height="108></a></li>
-                    <li><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/work-thumb6.jpg" width="160" height="120></a></li>
-                    <li><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/work-thumb7.jpg" width="192" height="108></a></li>
-                    <li><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/work-thumb8.png" width="192" height="108></a></li>
-                    <li><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/work-thumb9.png" width="160" height="160></a></li>
-                    <li><a rel="prettyPhoto[1]" title="Image Description"><img src="images/work/work-thumb10.png" width="180" height="140></a></li>
-                </ul>
-            </div>
-        <div class="bottom-divider"></div>
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section" aria-labelledby="about-title">
+    <div class="section-label"><span>01</span> About</div>
+    <div class="about-grid">
+      <figure class="portrait reveal">
+        <img src="images/designer-photo.webp" width="560" height="560" alt="Profile picture: a sleepy cat stretched out on a blanket">
+        <figcaption>Salom · Hello · こんにちは</figcaption>
+      </figure>
+
+      <div class="about-body">
+        <h2 id="about-title" class="display reveal">I turn ideas into things you can <em>almost touch</em>.</h2>
+        <p class="reveal">I'm Boburshox, a designer from Tashkent. I build 3D characters, product shots and interiors, and I design websites that are clean and easy to use. Alongside design I study finance and data science, so I like work where good looks meet clear numbers.</p>
+
+        <dl class="facts reveal">
+          <div><dt>Based in</dt><dd>Tashkent, Uzbekistan</dd></div>
+          <div><dt>Studying</dt><dd>Finance &amp; Data Science<br><span class="muted">Central Asian University (CAU)</span></dd></div>
+          <div><dt>Languages</dt><dd>Uzbek · English · Japanese</dd></div>
+          <div><dt>Code</dt><dd>Python, HTML &amp; CSS</dd></div>
+        </dl>
+      </div>
     </div>
-<!--End Work Section-->
 
-<!--Begin Connect Section-->  
-    <div id="connect">
-    	<h1>Connect</h1>
-        <div class="top-divider"></div>
-        	<div class="content">
-            	<div id="form">
-                	<form action="https://mail.google.com/mail/u/2/?pli=1#inbox?compose=GTvVlcRwPxSPPpWvNPXCJBjRplNpwVHVsnHWNbJZwGKRJHKnhpvvZwsFkHmxlczGPjmZsVXgkcBSC">
-                    	<span>Name</span>
-                        <input type="text" name="name" class="name" />
-                        <span>Email</span>
-                        <input type="text" name="email" class="email"/>
-                        <span>Message</span>
-                        <textarea class="message"></textarea>
-                        <input type="submit" name="submite" value="Submit" class="submit">
-                    </form>
-                </div>
-                <div id="social-footer">
-                	<h2>Follow Me:</h2>
-                    <p>If you have questions or request you can ask and do not forget to follow my pages in social media! </p>
-                    <ul id="sm-links">
-                    	<li><a href="https://www.facebook.com/boburshoh.hamroqulov" class="facebook">Facebook</a></li>
-           				<li><a href="https://twitter.com/Boburshokhroma" class="twitter">Twitter</a></li>
-            			<li><a href="#" class="dribble">Dribble</a></li>
-                        <li><a href="#" class="vimeo">Vimeo</a></li>
-                        <li><a href="https://www.youtube.com/channel/UC95GK4CCeBV1_kHLpPlM4XQ" class="youtube">YouTube</a></li>
-                        <li><a href="#" class="linkedin">LinkedIn</a></li>
-                    </ul>
-                </div>
-            </div>
+    <ol class="services">
+      <li class="reveal"><span class="num">01</span><h3>3D modeling &amp; rendering</h3><p>Characters, products and objects modelled, lit and rendered to a client's brief.</p></li>
+      <li class="reveal"><span class="num">02</span><h3>Interiors &amp; architecture</h3><p>Rooms and buildings drafted in AutoCAD and Revit, visualised in 3ds Max and V-Ray.</p></li>
+      <li class="reveal"><span class="num">03</span><h3>Web design</h3><p>Layouts and pages that combine text, images and motion — and work on every screen.</p></li>
+      <li class="reveal"><span class="num">04</span><h3>Data &amp; Python</h3><p>Cleaning, analysing and visualising data, with a focus on finance.</p></li>
+    </ol>
+  </section>
+
+  <!-- ================= WORK ================= -->
+  <section id="work" class="section section-dark" aria-labelledby="work-title">
+    <div class="section-label"><span>02</span> Selected work</div>
+    <div class="work-head">
+      <h2 id="work-title" class="display reveal">Renders &amp; <em>experiments</em></h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <sup>10</sup></button>
+        <button type="button" class="filter" data-filter="characters" aria-pressed="false">Characters <sup>2</sup></button>
+        <button type="button" class="filter" data-filter="products" aria-pressed="false">Products <sup>4</sup></button>
+        <button type="button" class="filter" data-filter="spaces" aria-pressed="false">Spaces <sup>2</sup></button>
+        <button type="button" class="filter" data-filter="objects" aria-pressed="false">Objects <sup>2</sup></button>
+      </div>
     </div>
-<!--End Connect Section--> 
 
-</div>
+    <ul class="gallery" id="gallery">
+      <li class="g-wide" data-cat="characters"><a href="images/work/full/pablo.webp" data-title="Robot character" data-cat-label="Character"><img src="images/work/thumbs/pablo.webp" width="720" height="405" alt="Stylised cactus robot character" loading="lazy"><span class="g-meta"><b>01</b> Robot character <em>Character</em></span></a></li>
+      <li data-cat="objects"><a href="images/work/full/work-thumb1.webp" data-title="Low-poly Christmas tree" data-cat-label="Object"><img src="images/work/thumbs/work-thumb1.webp" width="720" height="405" alt="Low-poly Christmas tree glowing with coloured lights" loading="lazy"><span class="g-meta"><b>02</b> Low-poly tree <em>Object</em></span></a></li>
+      <li class="g-tall" data-cat="characters"><a href="images/work/full/work-thumb4.webp" data-title="Anime character model" data-cat-label="Character"><img class="pos-top" src="images/work/thumbs/work-thumb4.webp" width="720" height="680" alt="Full-body anime-style girl character model" loading="lazy"><span class="g-meta"><b>03</b> Anime character <em>Character</em></span></a></li>
+      <li data-cat="objects"><a href="images/work/full/work-thumb10.webp" data-title="Off-road jeep" data-cat-label="Object"><img src="images/work/thumbs/work-thumb10.webp" width="720" height="540" alt="White off-road jeep kicking up sand" loading="lazy"><span class="g-meta"><b>04</b> Off-road jeep <em>Object</em></span></a></li>
+      <li class="g-wide" data-cat="spaces"><a href="images/work/full/work-thumb3.webp" data-title="Living-room interior" data-cat-label="Space"><img src="images/work/thumbs/work-thumb3.webp" width="720" height="540" alt="Living room with a leather sofa, posters and neon signs" loading="lazy"><span class="g-meta"><b>05</b> Living room <em>Space</em></span></a></li>
+      <li data-cat="products"><a href="images/work/full/work-thumb5.webp" data-title="“Mia's Brand” product scene" data-cat-label="Product"><img src="images/work/thumbs/work-thumb5.webp" width="720" height="405" alt="Pink 3D lettering reading Mia's Brand with floating fashion items" loading="lazy"><span class="g-meta"><b>06</b> Mia's Brand <em>Product</em></span></a></li>
+      <li data-cat="spaces"><a href="images/work/full/work-thumb6.webp" data-title="Isometric night city" data-cat-label="Space"><img src="images/work/thumbs/work-thumb6.webp" width="585" height="439" alt="Isometric city block of tall buildings at night" loading="lazy"><span class="g-meta"><b>07</b> Night city <em>Space</em></span></a></li>
+      <li data-cat="products"><a href="images/work/full/work-thumb7.webp" data-title="Soda can render" data-cat-label="Product"><img src="images/work/thumbs/work-thumb7.webp" width="720" height="405" alt="Red soda can on a black background" loading="lazy"><span class="g-meta"><b>08</b> Soda can <em>Product</em></span></a></li>
+      <li data-cat="products"><a href="images/work/full/work-thumb8.webp" data-title="Hand with cash — green" data-cat-label="Product"><img src="images/work/thumbs/work-thumb8.webp" width="720" height="405" alt="Hand holding a stack of banknotes on a green background" loading="lazy"><span class="g-meta"><b>09</b> Cash hand, green <em>Product</em></span></a></li>
+      <li data-cat="products"><a href="images/work/full/work-thumb9.webp" data-title="Hand with cash — wood" data-cat-label="Product"><img src="images/work/thumbs/work-thumb9.webp" width="720" height="720" alt="Hand holding banknotes on a wooden surface" loading="lazy"><span class="g-meta"><b>10</b> Cash hand, wood <em>Product</em></span></a></li>
+    </ul>
+  </section>
 
- <!-- The JavaScript -->  
-        <script type="text/javascript">
-    		$(function() {
-                $('#main-menu li a').bind('click',function(event){
-                    var $anchor = $(this);
-                    
-                    $('html, body').stop().animate({
-                        scrollTop: $($anchor.attr('href')).offset().top
-                    }, 1500,'easeInOutExpo');
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" class="section" aria-labelledby="exp-title">
+    <div class="section-label"><span>03</span> Experience</div>
+    <h2 id="exp-title" class="display reveal">What I <em>bring</em> to a project.</h2>
 
-                    event.preventDefault();
-                });
-            });
-			
- 			 $(document).ready(function(){
-    		$("a[rel^='prettyPhoto']").prettyPhoto({social_tools:false, deeplinking: false});
-  			});
+    <div class="exp-grid">
+      <div class="exp-col reveal">
+        <h3>Responsibilities</h3>
+        <ul class="ticks">
+          <li>Design the layout and look of new websites, and refresh existing ones.</li>
+          <li>Work closely with developers so designs are built as intended.</li>
+          <li>Model, light and render scenes in 3ds Max, V-Ray and Photoshop.</li>
+          <li>Teach V-Ray and Photoshop rendering workflows to other artists.</li>
+          <li>Draft residential and commercial buildings in AutoCAD and Revit.</li>
+          <li>Keep plans up to date with site changes and deliver final as-built drawings.</li>
+        </ul>
+      </div>
 
-        </script>
+      <div class="exp-col reveal">
+        <h3>Toolbox</h3>
+        <div class="skill-group"><h4>3D &amp; render</h4><ul class="chips"><li>3ds Max</li><li>V-Ray</li></ul></div>
+        <div class="skill-group"><h4>CAD</h4><ul class="chips"><li>AutoCAD</li><li>Revit</li></ul></div>
+        <div class="skill-group"><h4>Design</h4><ul class="chips"><li>Photoshop</li><li>InDesign</li></ul></div>
+        <div class="skill-group"><h4>Code &amp; data</h4><ul class="chips"><li>Python</li><li>HTML &amp; CSS</li><li>SEO</li></ul></div>
+        <div class="skill-group"><h4>How I work</h4><ul class="chips chips-soft"><li>Attention to detail</li><li>Patience</li><li>Analytical thinking</li><li>Clear communication</li></ul></div>
+      </div>
+
+      <div class="exp-col reveal">
+        <h3>Education</h3>
+        <div class="edu">
+          <p class="edu-school">Central Asian University</p>
+          <p class="muted">Tashkent · current student</p>
+          <p>Finance &amp; Data Science</p>
+        </div>
+        <h3 class="mt">Languages</h3>
+        <ul class="langs">
+          <li><span>Uzbek</span><span class="muted">O'zbekcha</span></li>
+          <li><span>English</span><span class="muted">English</span></li>
+          <li><span>Japanese</span><span class="muted">日本語</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section section-accent" aria-labelledby="contact-title">
+    <div class="section-label"><span>04</span> Contact</div>
+    <h2 id="contact-title" class="contact-title reveal">Let's make<br>something <em>real</em>.</h2>
+
+    <div class="email-row reveal">
+      <a class="big-email" href="mailto:hamroqulovb47@gmail.com">hamroqulovb47@gmail.com</a>
+      <button type="button" class="copy-btn" data-copy="hamroqulovb47@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+    </div>
+
+    <div class="contact-grid">
+      <form id="contact-form" class="reveal" data-email="hamroqulovb47@gmail.com" novalidate>
+        <div class="field">
+          <label for="cf-name">Your name</label>
+          <input type="text" id="cf-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="cf-email">Your email</label>
+          <input type="email" id="cf-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="cf-message">Tell me about your project</label>
+          <textarea id="cf-message" name="message" rows="4" required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-ink">Send message <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <ul class="links reveal" aria-label="Find me online">
+        <li><a href="https://t.me/exfer1" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-telegram"/></svg><span>Telegram</span><em>@exfer1</em></a></li>
+        <li><a href="https://www.instagram.com/exfer1" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg><span>Instagram</span><em>@exfer1</em></a></li>
+        <li><a href="https://www.linkedin.com/in/exfert/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span><em>in/exfert</em></a></li>
+        <li><a href="https://www.facebook.com/boburshoh.hamroqulov" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-facebook"/></svg><span>Facebook</span><em>boburshoh.hamroqulov</em></a></li>
+        <li><a href="https://twitter.com/Boburshokhroma" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>X</span><em>@Boburshokhroma</em></a></li>
+        <li><a href="https://www.youtube.com/channel/UC95GK4CCeBV1_kHLpPlM4XQ" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-youtube"/></svg><span>YouTube</span><em>Channel</em></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year">2026</span> Boburshox Xamraqulov</p>
+  <p>Designed &amp; built in Tashkent</p>
+  <p><a href="#top">Back to top ↑</a></p>
+</footer>
+
+<!-- Lightbox -->
+<dialog id="lightbox" aria-label="Image viewer">
+  <figure>
+    <img id="lb-img" src="" alt="">
+    <figcaption><span id="lb-caption"></span><span id="lb-count" class="lb-count"></span></figcaption>
+  </figure>
+  <button type="button" class="lb-btn lb-close" aria-label="Close">×</button>
+  <button type="button" class="lb-btn lb-prev" aria-label="Previous image">←</button>
+  <button type="button" class="lb-btn lb-next" aria-label="Next image">→</button>
+</dialog>
 </body>
 </html>
