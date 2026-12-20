@@ -178,6 +178,29 @@
     });
   }
 
+  // ---------- Latest GitHub repositories (falls back to the static list) ----------
+  var ghList = $('#gh-list');
+  if (ghList && window.fetch) {
+    fetch('https://api.github.com/users/LstAkva/repos?sort=pushed&per_page=10')
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function (repos) {
+        repos = repos.filter(function (r) { return !r.fork && !r.archived; }).slice(0, 4);
+        if (!repos.length) return;
+        var month = new Intl.DateTimeFormat('en-GB', { month: 'short', year: 'numeric' });
+        ghList.textContent = '';
+        repos.forEach(function (r) {
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = r.html_url; a.target = '_blank'; a.rel = 'noopener';
+          var b = document.createElement('b'); b.textContent = r.name;
+          var span = document.createElement('span');
+          span.textContent = (r.language ? r.language + ' · ' : '') + month.format(new Date(r.pushed_at));
+          a.appendChild(b); a.appendChild(span); li.appendChild(a); ghList.appendChild(li);
+        });
+      })
+      .catch(function () { /* keep the static list */ });
+  }
+
   // ---------- Copy email ----------
   $$('.copy-btn').forEach(function (btn) {
     var label = $('span', btn);
