@@ -20,9 +20,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&amp;family=Manrope:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<link href="styles.css" rel="stylesheet">
+<link href="styles.css?v=4" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
-<script src="js/main.js" defer></script>
+<script src="js/main.js?v=4" defer></script>
 
 <script type="application/ld+json">
 {
@@ -102,19 +102,20 @@
       </div>
     </div>
 
-    <div class="hero-visual" aria-hidden="true">
-      <div class="scene" id="scene" title="Drag to spin">
-        <div class="cube" id="cube">
-          <div class="face f-front"  style="background-image:url(images/work/thumbs/pablo.webp)"></div>
-          <div class="face f-back"   style="background-image:url(images/work/thumbs/work-thumb3.webp)"></div>
-          <div class="face f-right"  style="background-image:url(images/work/thumbs/work-thumb10.webp)"></div>
-          <div class="face f-left"   style="background-image:url(images/work/thumbs/work-thumb6.webp)"></div>
-          <div class="face f-top"    style="background-image:url(images/work/thumbs/work-thumb1.webp)"></div>
-          <div class="face f-bottom" style="background-image:url(images/work/thumbs/work-thumb7.webp)"></div>
+    <div class="hero-visual">
+      <div class="console" id="console">
+        <div class="console-bar" aria-hidden="true">
+          <i></i><i></i><i></i>
+          <span>boburshox.py — python 3</span>
         </div>
-        <div class="cube-shadow"></div>
+        <div class="console-out" id="console-out" role="log" aria-live="polite" aria-label="Console output"></div>
+        <form class="console-in" id="console-form" autocomplete="off">
+          <label for="console-input" class="console-prompt">&gt;&gt;&gt;</label>
+          <input id="console-input" type="text" spellcheck="false" autocapitalize="off" placeholder="type help, or tap a command" aria-label="Type a command">
+        </form>
+        <div class="console-chips" id="console-chips" aria-label="Suggested commands"></div>
       </div>
-      <p class="scene-hint">drag to spin ↻</p>
+      <p class="scene-hint">type or tap a command ↵</p>
     </div>
   </section>
 
@@ -230,9 +231,10 @@
   <section id="visuals" class="section section-dark" aria-labelledby="work-title">
     <div class="section-label"><span>03</span> Visuals</div>
     <div class="work-head">
-      <h2 id="work-title" class="display reveal">Past 3D work, <em>made in Blender</em></h2>
-      <div class="filters" role="group" aria-label="Filter renders">
-        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <sup>10</sup></button>
+      <h2 id="work-title" class="display reveal">Posters &amp; <em>past 3D work</em></h2>
+      <div class="filters" role="group" aria-label="Filter visuals">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <sup>14</sup></button>
+        <button type="button" class="filter" data-filter="posters" aria-pressed="false">Posters <sup>4</sup></button>
         <button type="button" class="filter" data-filter="characters" aria-pressed="false">Characters <sup>2</sup></button>
         <button type="button" class="filter" data-filter="products" aria-pressed="false">Products <sup>4</sup></button>
         <button type="button" class="filter" data-filter="spaces" aria-pressed="false">Spaces <sup>2</sup></button>
@@ -241,16 +243,20 @@
     </div>
 
     <ul class="gallery" id="gallery">
-      <li class="g-wide" data-cat="characters"><a href="images/work/full/pablo.webp" data-title="Robot character" data-cat-label="Character"><img src="images/work/thumbs/pablo.webp" width="720" height="405" alt="Stylised cactus robot character" loading="lazy"><span class="g-meta"><b>01</b> Robot character <em>Character</em></span></a></li>
-      <li data-cat="objects"><a href="images/work/full/work-thumb1.webp" data-title="Low-poly Christmas tree" data-cat-label="Object"><img src="images/work/thumbs/work-thumb1.webp" width="720" height="405" alt="Low-poly Christmas tree glowing with coloured lights" loading="lazy"><span class="g-meta"><b>02</b> Low-poly tree <em>Object</em></span></a></li>
-      <li class="g-tall" data-cat="characters"><a href="images/work/full/work-thumb4.webp" data-title="Anime character model" data-cat-label="Character"><img class="pos-top" src="images/work/thumbs/work-thumb4.webp" width="720" height="680" alt="Full-body anime-style girl character model" loading="lazy"><span class="g-meta"><b>03</b> Anime character <em>Character</em></span></a></li>
-      <li data-cat="objects"><a href="images/work/full/work-thumb10.webp" data-title="Off-road jeep" data-cat-label="Object"><img src="images/work/thumbs/work-thumb10.webp" width="720" height="540" alt="White off-road jeep kicking up sand" loading="lazy"><span class="g-meta"><b>04</b> Off-road jeep <em>Object</em></span></a></li>
-      <li class="g-wide" data-cat="spaces"><a href="images/work/full/work-thumb3.webp" data-title="Living-room interior" data-cat-label="Space"><img src="images/work/thumbs/work-thumb3.webp" width="720" height="540" alt="Living room with a leather sofa, posters and neon signs" loading="lazy"><span class="g-meta"><b>05</b> Living room <em>Space</em></span></a></li>
-      <li data-cat="products"><a href="images/work/full/work-thumb5.webp" data-title="“Mia's Brand” product scene" data-cat-label="Product"><img src="images/work/thumbs/work-thumb5.webp" width="720" height="405" alt="Pink 3D lettering reading Mia's Brand with floating fashion items" loading="lazy"><span class="g-meta"><b>06</b> Mia's Brand <em>Product</em></span></a></li>
-      <li data-cat="spaces"><a href="images/work/full/work-thumb6.webp" data-title="Isometric night city" data-cat-label="Space"><img src="images/work/thumbs/work-thumb6.webp" width="585" height="439" alt="Isometric city block of tall buildings at night" loading="lazy"><span class="g-meta"><b>07</b> Night city <em>Space</em></span></a></li>
-      <li data-cat="products"><a href="images/work/full/work-thumb7.webp" data-title="Soda can render" data-cat-label="Product"><img src="images/work/thumbs/work-thumb7.webp" width="720" height="405" alt="Red soda can on a black background" loading="lazy"><span class="g-meta"><b>08</b> Soda can <em>Product</em></span></a></li>
-      <li data-cat="products"><a href="images/work/full/work-thumb8.webp" data-title="Hand with cash — green" data-cat-label="Product"><img src="images/work/thumbs/work-thumb8.webp" width="720" height="405" alt="Hand holding a stack of banknotes on a green background" loading="lazy"><span class="g-meta"><b>09</b> Cash hand, green <em>Product</em></span></a></li>
-      <li data-cat="products"><a href="images/work/full/work-thumb9.webp" data-title="Hand with cash — wood" data-cat-label="Product"><img src="images/work/thumbs/work-thumb9.webp" width="720" height="720" alt="Hand holding banknotes on a wooden surface" loading="lazy"><span class="g-meta"><b>10</b> Cash hand, wood <em>Product</em></span></a></li>
+      <li class="g-wide g-tall g-poster" data-cat="posters" style="--tile-bg:#f8f5f0"><a href="images/work/full/design-era.webp" data-title="The ERA — student council brochure" data-cat-label="Poster"><img src="images/work/thumbs/design-era.webp" width="720" height="557" alt="Bold typographic brochure for the CAU Student Council: “Your campus. Your events. Your era.”" loading="lazy"><span class="g-meta"><b>01</b> The ERA brochure <em>Poster</em></span></a></li>
+      <li class="g-tall g-poster" data-cat="posters" style="--tile-bg:#ff8601"><a href="images/work/full/design-debate.webp" data-title="Ibrat Debate session poster" data-cat-label="Poster"><img src="images/work/thumbs/design-debate.webp" width="509" height="720" alt="Orange poster for an Ibrat Debate session with two podiums and the motion “Self-studying is more efficient than groupwork”" loading="lazy"><span class="g-meta"><b>02</b> Debate session <em>Poster</em></span></a></li>
+      <li class="g-poster" data-cat="posters" style="--tile-bg:#ffffff"><a href="images/work/full/design-quiet-power.webp" data-title="“Quiet Power” — U-Engineer post" data-cat-label="Poster"><img src="images/work/thumbs/design-quiet-power.webp" width="720" height="720" alt="Poster titled Quiet Power about electrical engineering, renewable energy and storage, with a circuit-line battery icon" loading="lazy"><span class="g-meta"><b>03</b> Quiet Power <em>Poster</em></span></a></li>
+      <li class="g-poster" data-cat="posters" style="--tile-bg:#ffffff"><a href="images/work/full/design-civil.webp" data-title="“Civil Engineering — Building the Future” — U-Engineer post" data-cat-label="Poster"><img src="images/work/thumbs/design-civil.webp" width="720" height="720" alt="Line illustration of a bridge, crane and buildings titled Civil Engineering: Building the Future" loading="lazy"><span class="g-meta"><b>04</b> Civil engineering <em>Poster</em></span></a></li>
+      <li class="g-wide" data-cat="characters"><a href="images/work/full/pablo.webp" data-title="Robot character" data-cat-label="Character"><img src="images/work/thumbs/pablo.webp" width="720" height="405" alt="Stylised cactus robot character" loading="lazy"><span class="g-meta"><b>05</b> Robot character <em>Character</em></span></a></li>
+      <li data-cat="objects"><a href="images/work/full/work-thumb1.webp" data-title="Low-poly Christmas tree" data-cat-label="Object"><img src="images/work/thumbs/work-thumb1.webp" width="720" height="405" alt="Low-poly Christmas tree glowing with coloured lights" loading="lazy"><span class="g-meta"><b>06</b> Low-poly tree <em>Object</em></span></a></li>
+      <li class="g-tall" data-cat="characters"><a href="images/work/full/work-thumb4.webp" data-title="Anime character model" data-cat-label="Character"><img class="pos-top" src="images/work/thumbs/work-thumb4.webp" width="720" height="680" alt="Full-body anime-style girl character model" loading="lazy"><span class="g-meta"><b>07</b> Anime character <em>Character</em></span></a></li>
+      <li data-cat="objects"><a href="images/work/full/work-thumb10.webp" data-title="Off-road jeep" data-cat-label="Object"><img src="images/work/thumbs/work-thumb10.webp" width="720" height="540" alt="White off-road jeep kicking up sand" loading="lazy"><span class="g-meta"><b>08</b> Off-road jeep <em>Object</em></span></a></li>
+      <li class="g-wide" data-cat="spaces"><a href="images/work/full/work-thumb3.webp" data-title="Living-room interior" data-cat-label="Space"><img src="images/work/thumbs/work-thumb3.webp" width="720" height="540" alt="Living room with a leather sofa, posters and neon signs" loading="lazy"><span class="g-meta"><b>09</b> Living room <em>Space</em></span></a></li>
+      <li data-cat="products"><a href="images/work/full/work-thumb5.webp" data-title="“Mia's Brand” product scene" data-cat-label="Product"><img src="images/work/thumbs/work-thumb5.webp" width="720" height="405" alt="Pink 3D lettering reading Mia's Brand with floating fashion items" loading="lazy"><span class="g-meta"><b>10</b> Mia's Brand <em>Product</em></span></a></li>
+      <li data-cat="spaces"><a href="images/work/full/work-thumb6.webp" data-title="Isometric night city" data-cat-label="Space"><img src="images/work/thumbs/work-thumb6.webp" width="585" height="439" alt="Isometric city block of tall buildings at night" loading="lazy"><span class="g-meta"><b>11</b> Night city <em>Space</em></span></a></li>
+      <li data-cat="products"><a href="images/work/full/work-thumb7.webp" data-title="Soda can render" data-cat-label="Product"><img src="images/work/thumbs/work-thumb7.webp" width="720" height="405" alt="Red soda can on a black background" loading="lazy"><span class="g-meta"><b>12</b> Soda can <em>Product</em></span></a></li>
+      <li data-cat="products"><a href="images/work/full/work-thumb8.webp" data-title="Hand with cash — green" data-cat-label="Product"><img src="images/work/thumbs/work-thumb8.webp" width="720" height="405" alt="Hand holding a stack of banknotes on a green background" loading="lazy"><span class="g-meta"><b>13</b> Cash hand, green <em>Product</em></span></a></li>
+      <li data-cat="products"><a href="images/work/full/work-thumb9.webp" data-title="Hand with cash — wood" data-cat-label="Product"><img src="images/work/thumbs/work-thumb9.webp" width="720" height="720" alt="Hand holding banknotes on a wooden surface" loading="lazy"><span class="g-meta"><b>14</b> Cash hand, wood <em>Product</em></span></a></li>
     </ul>
   </section>
 
