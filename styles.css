@@ -508,17 +508,17 @@ em { font-style: normal; }
 }
 .timeline { position: relative; }
 .timeline::before {
-  content: ""; position: absolute; left: 86px; top: 8px; bottom: 8px;
+  content: ""; position: absolute; left: 103px; top: 8px; bottom: 8px;
   width: 1.5px; background: var(--line);
 }
 .timeline > li {
-  display: grid; grid-template-columns: 70px minmax(0, 1fr);
+  display: grid; grid-template-columns: 88px minmax(0, 1fr);
   gap: 32px;
   padding-bottom: 36px;
   position: relative;
 }
 .timeline > li::before {
-  content: ""; position: absolute; left: 81px; top: 6px;
+  content: ""; position: absolute; left: 98px; top: 6px;
   width: 12px; height: 12px; border-radius: 50%;
   background: var(--paper); border: 2px solid var(--ink);
 }
@@ -549,6 +549,14 @@ em { font-style: normal; }
   padding: 11px 0; border-bottom: 1px solid var(--line);
   font-weight: 600;
 }
+.awards li {
+  padding: 10px 0; border-bottom: 1px solid var(--line);
+  font-size: 15px; line-height: 1.45;
+}
+.awards li:first-child { padding-top: 0; }
+.awards li:last-child { border-bottom: 0; }
+.awards b { display: block; font: 600 13px var(--f-mono); color: var(--accent); margin-bottom: 2px; }
+.awards .muted { font-size: 14px; }
 .langs li:last-child { border-bottom: 0; padding-bottom: 0; }
 .langs .muted { font-weight: 400; }
 

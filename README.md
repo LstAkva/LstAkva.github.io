@@ -1,11 +1,11 @@
 # Boburshox Xamraqulov — Portfolio
 
-Personal site of Boburshox Xamraqulov — finance & data science student at Central Asian University, Python developer and 3D/web designer from Tashkent, Uzbekistan.
+Personal site of Boburshox Xamraqulov — economics student at Central Asian University, Python developer and designer from Tashkent, Uzbekistan.
 Hosted on GitHub Pages (`lstakva.github.io`).
 
 ## Structure
 
-- `index.html` — page markup: hero (spinning 3D cube of renders), About, Projects (ZakoWhat + live GitHub repos), Visuals (3D gallery), Journey (timeline + toolbox), Contact
+- `index.html` — page markup: hero (spinning 3D cube of renders), About, Projects (ZakoWhat + live GitHub repos), Visuals (3D gallery), Journey (timeline, recognition, toolbox), Contact
 - `styles.css` — all styles (paper/ink palette, vermilion accent `#ff4a1c`)
 - `js/main.js` — cube spin/drag, live GitHub repo list, gallery filters, lightbox, scroll reveals, Tashkent clock, copy-email, contact form (no dependencies)
 - `favicon.svg` — BX monogram
